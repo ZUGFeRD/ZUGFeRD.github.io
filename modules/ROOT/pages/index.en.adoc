@@ -101,6 +101,7 @@ link:https://www.ferd-net.de/standards/zugferd[ZUGFeRD]/Factur-X is a standard t
 * link:https://github.com/Duclevn/Fakt-utils-release[Fakt-utils], a GUI for link:https://github.com/phax/[Philipp]'s tools, and also a viewer, validator and creator
 * The link:https://apps.nextcloud.com/apps/files_ublcii_viewer#app-gallery[Nextcloud UBL/CII e-invoice viewer]: this allows you to open and view electronic invoices in UBL and CII (XML) formats directly within Nextcloud. link:https://github.com/Verony-makesIT/files_ublcii_viewer-public[Source]
 * E-Rechnung-Viewer is an link:https://github.com/allrounderx/e-rechnung-viewer[open source (MIT) in-browser viewer] for XRechnung (CII/UBL), ZUGFeRD/Factur-X PDF and Peppol BIS 3.0, with a quick check of totals and mandatory fields. Zero dependencies, nothing is uploaded; link:https://allrounderx.de/e-rechnung-ansehen.html[try it online].
+* erechnung-viewer, a link:https://github.com/Friedrichkrone/erechnung-viewer[MIT licensed viewer that runs locally in the browser] for XRechnung (UBL and CII), ZUGFeRD and Factur-X PDF and XML, with an link:https://schwerpunkt.tech/werkzeuge/xrechnung-viewer[online version] (also checks EN 16931 mandatory fields, XRechnung BR-DE and calculation rules, but no schema/Schematron validation)
 
 === Redaction
 * Andreas Starkes original little python utility to link:https://github.com/ZUGFeRD/einvoice-anonymizer[remove personal data/anonymize] invoices 
