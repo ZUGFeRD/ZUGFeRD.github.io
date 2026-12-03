@@ -79,6 +79,7 @@ link:https://www.ferd-net.de/standards/zugferd[ZUGFeRD]/Factur-X is a standard t
   ** Robert Grosskopfs link:https://www.familiegrosskopf.de/robert/index.php?&Inhalt=xrechnung[LibreOffice Base] XRechnung
 * link:https://github.com/akretion/factur-x-libreoffice-extension[Factur-X extension for LibreOffice] is a LibreOffice extension to generate Factur-X invoices from LibreOffice Calc published under the GPL licence (link:https://www.youtube.com/watch?v=ldD-1W8yIv0[video tutorial])
 *  The Gate (g8) is a factur-x producing android app   https://github.com/gatesuperapp/g8-invoicing 
+* link:https://github.com/nolvihq/nolvi[Nolvi] is a self-hosted CRM and invoicing application for agencies and freelancers (AGPL-3.0). It issues Factur-X invoices (PDF/A-3b, EN 16931 profile) produced with the factur-x Python library and checked with veraPDF and the CEN schematron in CI.
 
 === ZUGFeRD/Factur-X Consuming
 * Open-source homebanking application: link:https://www.willuhn.de/products/hibiscus/[Hibiscus]
