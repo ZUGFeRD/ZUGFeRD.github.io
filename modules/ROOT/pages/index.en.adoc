@@ -95,6 +95,7 @@ link:https://www.ferd-net.de/standards/zugferd[ZUGFeRD]/Factur-X is a standard t
 * OpenXRechnungToolbox is an link:https://github.com/jcthiele/OpenXRechnungToolbox[open source cross platform XRechnung viewer] as well as
 * Quba-Viewer, a link:https://quba-viewer.org[open source cross platform multi format viewer] (also displaying ZUGFeRD/Factur-X PDF and XML)
 * The link:https://apps.nextcloud.com/apps/files_ublcii_viewer#app-gallery[Nextcloud UBL/CII e-invoice viewer]: this allows you to open and view electronic invoices in UBL and CII (XML) formats directly within Nextcloud. link:https://github.com/Verony-makesIT/files_ublcii_viewer-public[Source]
+* E-Rechnung-Viewer is an link:https://github.com/allrounderx/e-rechnung-viewer[open source (MIT) in-browser viewer] for XRechnung (CII/UBL), ZUGFeRD/Factur-X PDF and Peppol BIS 3.0, with a quick check of totals and mandatory fields. Zero dependencies, nothing is uploaded; link:https://allrounderx.de/e-rechnung-ansehen.html[try it online].
 
 === Redaction
 * Andreas Starkes original little python utility to link:https://github.com/ZUGFeRD/einvoice-anonymizer[remove personal data/anonymize] invoices 
@@ -111,3 +112,4 @@ link:https://www.ferd-net.de/standards/zugferd[ZUGFeRD]/Factur-X is a standard t
 * And there is a MIT licensed parser for the Factur-X/ZUGFeRD Spec https://github.com/S2-Industries/FactoorSharp.FacturXDocumentationParser publishing to http://doc.factoorsharp.com/
 * xpdf has a interesting link:https://www.xpdfreader.com/pdfdetach-man.html[pdfdetach] command line tool to extract the XML from the PDF
 * There is a link:https://github.com/ZUGFeRD/corpus/tree/master/[corpus] of samples, with german B2B samples in the XML-Rechnung subdirectory and Facturnorm published link:https://github.com/eliovermeer/facturnorm-en16931-test-invoices[100 samples]
+* allrounderX published link:https://github.com/allrounderx/e-rechnung-viewer/tree/main/testdateien[test files from the German trades] (MIT): seven everyday cases (labour costs under § 35a EStG with early-payment discount, progress invoice, final invoice with prepayment and retention, § 13b reverse charge, public buyer with Leitweg-ID, credit note, cancellation), each as XRechnung 3.0 CII, XRechnung 3.0 UBL and ZUGFeRD PDF (EN 16931), all ACCEPTABLE to the KoSIT validator 1.6.3 with the XRechnung 3.0.2 configuration, plus three files with deliberate errors
