@@ -111,3 +111,4 @@ link:https://www.ferd-net.de/standards/zugferd[ZUGFeRD]/Factur-X is a standard t
 * And there is a MIT licensed parser for the Factur-X/ZUGFeRD Spec https://github.com/S2-Industries/FactoorSharp.FacturXDocumentationParser publishing to http://doc.factoorsharp.com/
 * xpdf has a interesting link:https://www.xpdfreader.com/pdfdetach-man.html[pdfdetach] command line tool to extract the XML from the PDF
 * There is a link:https://github.com/ZUGFeRD/corpus/tree/master/[corpus] of samples, with german B2B samples in the XML-Rechnung subdirectory and Facturnorm published link:https://github.com/eliovermeer/facturnorm-en16931-test-invoices[100 samples]
+* link:https://github.com/akaasten/factur-x-test-invoices[Factur-X test invoices] (invoices CC0, scripts MIT): 8 valid and 15 deliberately faulty Factur-X 1.10 files in the EN 16931, BASIC WL and MINIMUM profiles, with a manifest giving the expected result of each. By the author of CheckFacturX.
