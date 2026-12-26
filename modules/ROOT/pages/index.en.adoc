@@ -97,6 +97,7 @@ link:https://www.ferd-net.de/standards/zugferd[ZUGFeRD]/Factur-X is a standard t
 * Ultramarin Viewer is a link:https://www.ultramarinviewer.de/[freeware viewer] for XRechnung based on these XSLTs, additionally
 * OpenXRechnungToolbox is an link:https://github.com/jcthiele/OpenXRechnungToolbox[open source cross platform XRechnung viewer] as well as
 * Quba-Viewer, a link:https://quba-viewer.org[open source cross platform multi format viewer] (also displaying ZUGFeRD/Factur-X PDF and XML)
+* link:https://github.com/Duclevn/Fakt-utils-release[Fakt-utils], a GUI for link:https://github.com/phax/[Philipp]'s tools, and also a viewer, validator and creator   
 * The link:https://apps.nextcloud.com/apps/files_ublcii_viewer#app-gallery[Nextcloud UBL/CII e-invoice viewer]: this allows you to open and view electronic invoices in UBL and CII (XML) formats directly within Nextcloud. link:https://github.com/Verony-makesIT/files_ublcii_viewer-public[Source]
 * E-Rechnung-Viewer is an link:https://github.com/allrounderx/e-rechnung-viewer[open source (MIT) in-browser viewer] for XRechnung (CII/UBL), ZUGFeRD/Factur-X PDF and Peppol BIS 3.0, with a quick check of totals and mandatory fields. Zero dependencies, nothing is uploaded; link:https://allrounderx.de/e-rechnung-ansehen.html[try it online].
 
