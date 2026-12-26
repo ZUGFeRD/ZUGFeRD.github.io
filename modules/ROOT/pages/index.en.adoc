@@ -69,6 +69,7 @@ link:https://www.ferd-net.de/standards/zugferd[ZUGFeRD]/Factur-X is a standard t
 * link:https://github.com/ExtremTechniker/einvoice-validator[einvoice-validator] (Apache 2.0, Go, no Java) validates ZUGFeRD/Factur-X (PDF or XML, all profiles), XRechnung (UBL and CII) and EN 16931 with the unmodified FeRD and KoSIT rule sets and produces the same report as the KoSIT validator (identical on 219 of 219 test invoices). Runs as a command-line tool with JUnit output for CI, as a Docker HTTP service and as WebAssembly in the browser at link:https://xn--rechnungsprfer-qsb.eu/[rechnungsprüfer.eu], where the file is checked locally and not uploaded. For a PDF it checks the embedded XML, not PDF/A conformance.
 * link:http://verapdf.org/[VeraPDF], validates PDF-A,
 * link:https://exiftool.org/[Exiftool] allows to quickly check PDF/A meta data,
+* link:https://github.com/DASTA-GmbH/erechnung-mcp[DASTA E-Rechnung MCP] validates XRechnung XML with KoSIT and compares invoice lines with order and receipt CSV files locally (CLI and MCP, Docker, Apache-2.0).
 
 
 === Official Sources
