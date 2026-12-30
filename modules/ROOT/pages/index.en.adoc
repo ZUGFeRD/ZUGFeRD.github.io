@@ -89,6 +89,7 @@ link:https://www.ferd-net.de/standards/zugferd[ZUGFeRD]/Factur-X is a standard t
 * link:https://github.com/akretion/factur-x-libreoffice-extension[Factur-X extension for LibreOffice] is a LibreOffice extension to generate Factur-X invoices from LibreOffice Calc published under the GPL licence (link:https://www.youtube.com/watch?v=ldD-1W8yIv0[video tutorial])
 *  The Gate (g8) is a factur-x producing android app   https://github.com/gatesuperapp/g8-invoicing 
 * link:https://github.com/nolvihq/nolvi[Nolvi] is a self-hosted CRM and invoicing application for agencies and freelancers (AGPL-3.0). It issues Factur-X invoices (PDF/A-3b, EN 16931 profile) produced with the factur-x Python library and checked with veraPDF and the CEN schematron in CI.
+* link:https://statementflow.io/de/zugferd-erstellen[StatementFlow ZUGFeRD-Erstellung] (commercial online service, German) turns an existing PDF or scanned invoice into a ZUGFeRD 2.x PDF/A-3b with factur-x.xml (EN 16931 profile): the fields are read from the file, missing ones are filled in a form, and the totals and § 14 UStG fields are checked before download. The output passes Mustang 2.27 (veraPDF and the CEN Schematron). A sister page writes XRechnung 3.0 UBL, ACCEPTABLE to the KoSIT validator 1.6.3 with the XRechnung 3.0.2 configuration.
 
 === ZUGFeRD/Factur-X Consuming
 * Open-source homebanking application: link:https://www.willuhn.de/products/hibiscus/[Hibiscus]
@@ -101,6 +102,7 @@ link:https://www.ferd-net.de/standards/zugferd[ZUGFeRD]/Factur-X is a standard t
 * link:https://github.com/Duclevn/Fakt-utils-release[Fakt-utils], a GUI for link:https://github.com/phax/[Philipp]'s tools, and also a viewer, validator and creator
 * The link:https://apps.nextcloud.com/apps/files_ublcii_viewer#app-gallery[Nextcloud UBL/CII e-invoice viewer]: this allows you to open and view electronic invoices in UBL and CII (XML) formats directly within Nextcloud. link:https://github.com/Verony-makesIT/files_ublcii_viewer-public[Source]
 * E-Rechnung-Viewer is an link:https://github.com/allrounderx/e-rechnung-viewer[open source (MIT) in-browser viewer] for XRechnung (CII/UBL), ZUGFeRD/Factur-X PDF and Peppol BIS 3.0, with a quick check of totals and mandatory fields. Zero dependencies, nothing is uploaded; link:https://allrounderx.de/e-rechnung-ansehen.html[try it online].
+* The link:https://statementflow.io/de/xrechnung-viewer[StatementFlow e-invoice viewer] (online, free to view, German/English/Polish/French) displays XRechnung (CII and UBL), ZUGFeRD/Factur-X PDF, Peppol BIS 3.0 and KSeF FA(3) invoices, checks the EN 16931 totals and VAT breakdown, and exports a readable PDF or Excel. It reads the file in the browser; it does not run the official Schematron.
 
 === Redaction
 * Andreas Starkes original little python utility to link:https://github.com/ZUGFeRD/einvoice-anonymizer[remove personal data/anonymize] invoices 
