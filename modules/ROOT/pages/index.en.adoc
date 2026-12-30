@@ -73,6 +73,7 @@ link:https://www.ferd-net.de/standards/zugferd[ZUGFeRD]/Factur-X is a standard t
 * link:http://verapdf.org/[VeraPDF], validates PDF-A,
 * link:https://exiftool.org/[Exiftool] allows to quickly check PDF/A meta data,
 * link:https://github.com/DASTA-GmbH/erechnung-mcp[DASTA E-Rechnung MCP] validates XRechnung XML with KoSIT and compares invoice lines with order and receipt CSV files locally (CLI and MCP, Docker, Apache-2.0).
+* link:https://github.com/voidrab/gopdfrab[gopdfrab] (AGPL-3.0 or commercial, Go, no Java) validates ZUGFeRD 1.0/2.x and Factur-X PDFs, both the PDF/A-3b conformance of the PDF and the embedded XML, as well as standalone XRechnung (CII and UBL). It implements the EN 16931 and XRechnung rules itself instead of running the official Schematron. It also converts an ordinary PDF and a CII XML file into a PDF/A-3b invoice. Runs as a Go library, a command-line tool, a Docker image, a GitHub Action and link:https://gopdfrab.voidrab.com/zugferd-validator[in the browser], where the file is checked locally and not uploaded.
 
 
 === Official Sources
